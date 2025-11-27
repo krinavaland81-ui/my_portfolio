@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krina Valand | Portfolio</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Poppins, sans-serif;
+        }
+
+        /* LIVE BACKGROUND */
+        body {
+            background: linear-gradient(120deg, #4c6ef5, #9b72f2, #ff6ec7);
+            background-size: 400% 400%;
+            animation: gradientMove 12s infinite ease-in-out;
+            color: white;
+        }
+
+        @keyframes gradientMove {
+            0% {background-position: 0% 50%;}
+            50% {background-position: 100% 50%;}
+            100% {background-position: 0% 50%;}
+        }
+
+        /* Navbar */
+        nav {
+            width: 100%;
+            padding: 15px 50px;
+            position: fixed;
+            top: 0;
+            display: flex;
+            justify-content: flex-end;
+            gap: 25px;
+            background: rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(7px);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 120px 80px;
+            min-height: 100vh;
+        }
+
+        .hero-text h1 {
+            font-size: 55px;
+            font-weight: 700;
+        }
+
+        .hero-text h2 {
+            font-size: 28px;
+            margin-top: 10px;
+        }
+
+        .hero-text p {
+            margin-top: 20px;
+            font-size: 18px;
+            max-width: 500px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            background: white;
+            color: #4c6ef5;
+            font-weight: bold;
+            border-radius: 8px;
+            text-decoration: none;
+        }
+
+        /* Profile Image */
+        .profile-img img {
+            width: 330px;
+            height: 330px;
+            border-radius: 50%;
+            border: 5px solid white;
+            object-fit: cover;
+            box-shadow: 0px 0px 30px rgba(0,0,0,0.4);
+        }
+
+        /* Sections */
+        section {
+            padding: 80px;
+            background: white;
+            color: black;
+        }
+
+        h2 {
+            color: #4c6ef5;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        /* Skills Badges */
+        .skills span{
+            display: inline-block;
+            padding: 10px 20px;
+            background: #4c6ef5;
+            color: white;
+            border-radius: 25px;
+            margin: 5px;
+            font-size: 15px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            background: #00000070;
+            padding: 20px;
+            color: white;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+        <div class="hero-text">
+            <h1>Hi, I'm <span style="color:#ffe66d;">Krina Valand</span></h1>
+            <h2>BCA Student | Full Stack Developer</h2>
+            <p>
+                I recently completed my internship at ITC Company where I worked as a Full Stack Development Intern.  
+                I love creating modern, attractive, and user-friendly web applications.
+            </p>
+
+            <a href="#contact" class="btn">Hire Me</a>
+        </div>
+
+        <div class="profile-img">
+            <!-- your picture here -->
+            <img src="./myphoto.jpg" alt="Krina Image">
+        </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            My name is <b>Krina Valand</b>, a passionate BCA student with a strong interest in
+            web development and programming.  
+            I completed my internship in <b>Full Stack Development at ITC Company</b> where I worked on
+            real-world projects involving frontend and backend technologies.
+        </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>React</span>
+            <span>Node.js</span>
+            <span>MongoDB</span>
+            <span>Git & GitHub</span>
+            <span>Responsive Design</span>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <h2>Projects</h2>
+        <p>✔ Portfolio Website<br>
+           ✔ Pet Shop Web App<br>
+           ✔ Login & Register System<br>
+           ✔ Full Stack E-commerce Demo<br>
+           ✔ Internship Assignment Projects
+        </p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <p><b>Email:</b>krinavaland81@gmail.com</p>
+        <p><b>Phone:</b> +91 7436052161</p>
+    </section>
+
+    <footer>
+        © 2025 Krina Valand | All Rights Reserved
+    </footer>
+
+</body>
+</html>
